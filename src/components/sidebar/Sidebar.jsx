@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './Sidebar.css'
-import Logo from '../../assets/Logo.png' // Logotip yo'li to'g'riligini tekshiring
+import Logo from '../../assets/Logo.png' 
 
 const menu = [
   {
@@ -33,25 +33,21 @@ const SidebarItem = ({ icon, text, isOpen }) => {
   return (
     <div className="item">
       <span className="icon">{icon}</span>
-      {/* Faqat ochiq bo'lgandagina matn ko'rinadi */}
       <span className={`text ${isOpen ? 'show' : 'hide'}`}>{text}</span>
     </div>
   )
 }
 
 const Sidebar = () => {
-  // Sidebarni o'z ichida boshqarish uchun state (boshlanishiga yopiq yoki ochiq qilish mumkin)
   const [isOpen, setIsOpen] = useState(false)
 
   return (
     <div className={isOpen ? 'sidebar open' : 'sidebar'}>
 
-      {/* LOGO (Bosganda ochiladi/yopiladi) */}
       <div className="logo" onClick={() => setIsOpen(!isOpen)} title="Menuni ochish/yopish">
         <img src={Logo} alt="logo" />
       </div>
 
-      {/* MENU */}
       <div className="menu">
         {
           menu.map((item, index) => (
@@ -65,7 +61,6 @@ const Sidebar = () => {
         }
       </div>
 
-      {/* PROFILE */}
       <div className="profile">
         <span className="profile-icon">👤</span>
         {isOpen && <span className="profile-text">Profile</span>}
