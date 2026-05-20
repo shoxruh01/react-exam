@@ -1,0 +1,27 @@
+
+.fodmenu {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.fodmenuItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 12px 18px;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.fodmenuItem p {
+  margin: 0;
+}
+
+.fodmenuItem.active {
+  border-color: #0d8b73;
+}
